@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neide José Lote Balata - Currículo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 17px;
+            color: #1e293b;
+        }
+
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            background: white;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            padding: 12mm 10mm;
+            position: relative;
+            break-after: page;
+            page-break-after: always;
+        }
+
+        .page:last-child {
+            margin-bottom: 0;
+            break-after: auto;
+            page-break-after: auto;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .page {
+                box-shadow: none;
+                margin: 0;
+                padding: 12mm 10mm;
+                break-after: page;
+                page-break-after: always;
+            }
+            .page:last-child {
+                break-after: auto;
+                page-break-after: auto;
+            }
+        }
+
+        h1 {
+            font-size: 34px;
+            font-weight: 700;
+            color: #0f3b5c;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        .subhead {
+            font-size: 19px;
+            color: #2c6e9e;
+            border-bottom: 3px solid #2c6e9e;
+            display: inline-block;
+            padding-bottom: 4px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        h2 {
+            font-size: 21px;
+            font-weight: 600;
+            color: #1e4a76;
+            margin: 20px 0 12px 0;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #cbd5e1;
+        }
+
+        /* Contactos em grid de duas colunas - versão final equilibrada */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px 24px;
+            background: #f8fafc;
+            padding: 12px 16px;
+            border-radius: 12px;
+            margin: 16px 0 20px 0;
+            font-size: 16px;
+        }
+
+        .contact-grid .full-width {
+            grid-column: span 2;
+        }
+
+        .contact-grid i {
+            width: 24px;
+            color: #2c6e9e;
+        }
+
+        .two-col-grid {
+            display: flex;
+            gap: 28px;
+            margin-top: 8px;
+        }
+
+        .col-left, .col-right {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .title-group {
+            min-height: 65px;
+            display: flex;
+            align-items: flex-end;
+        }
+        .title-group h2 {
+            margin: 0 0 12px 0;
+            width: 100%;
+        }
+
+        .education-section {
+            margin-top: 5px;
+        }
+        .education-item {
+            margin-bottom: 18px;
+        }
+        .education-title {
+            font-weight: 700;
+            color: #0c4a6e;
+            margin-bottom: 4px;
+            font-size: 17px;
+        }
+        .education-detail {
+            text-align: justify;
+            line-height: 1.45;
+            color: #334155;
+            font-size: 16px;
+        }
+
+        .custom-bullet {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 20px;
+        }
+        .custom-bullet li {
+            position: relative;
+            padding-left: 22px;
+            margin-bottom: 8px;
+            text-align: justify;
+            line-height: 1.45;
+        }
+        .custom-bullet li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #2c6e9e;
+            font-size: 17px;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 5px;
+            flex: 1;
+        }
+        .skill-item {
+            line-height: 1.4;
+            text-align: justify;
+            color: #1e293b;
+            display: block;
+            position: relative;
+            padding-left: 22px;
+        }
+        .skill-item::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #2c6e9e;
+        }
+
+        .job {
+            margin-bottom: 20px;
+        }
+        .job-title {
+            font-weight: 700;
+            font-size: 17px;
+            color: #0c4a6e;
+        }
+        .company {
+            font-weight: 600;
+            color: #334155;
+            display: inline-block;
+        }
+        .period {
+            font-size: 15px;
+            color: #5b6e8c;
+            margin-left: 8px;
+        }
+        .desc-list {
+            margin-top: 6px;
+            padding-left: 0;
+            list-style: none;
+        }
+        .desc-list li {
+            position: relative;
+            padding-left: 22px;
+            margin-bottom: 6px;
+            text-align: justify;
+            line-height: 1.45;
+        }
+        .desc-list li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #2c6e9e;
+        }
+
+        .ref-item {
+            margin-bottom: 14px;
+            font-size: 16px;
+            border-left: 2px solid #94a3b8;
+            padding-left: 14px;
+            line-height: 1.4;
+        }
+
+        p {
+            text-align: justify;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 220mm) {
+            .page {
+                width: 100%;
+                padding: 10mm 8mm;
+            }
+            .two-col-grid {
+                flex-direction: column;
+                gap: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PÁGINA 1 – DADOS PESSOAIS, PERFIL, FORMAÇÃO, LÍNGUAS, COMPETÊNCIAS, ÁREAS DE INTERESSE -->
+    <div class="page">
+        <h1>Neide José Lote Balata</h1>
+        <div class="subhead">Técnica de Contabilidade, Gestão e Facturação</div>
+
+        <!-- Contactos reorganizados em duas colunas equilibradas -->
+        <div class="contact-grid">
+            <span><i class="fas fa-phone-alt"></i> +258 84 919 1884</span>
+            <span><i class="fas fa-phone-alt"></i> +258 82 919 1880 (esposo)</span>
+            <span><i class="fas fa-envelope"></i> neide.lbalata@gmail.com</span>
+            <span><i class="fas fa-calendar-alt"></i> 13 Dezembro 1996</span>
+            <span><i class="fas fa-globe"></i> Moçambicana | Casada | Natural de Maputo</span>
+            <span><i class="fas fa-id-card"></i> BI nº 100100021000Q</span>
+            <span class="full-width"><i class="fas fa-map-marker-alt"></i> Bairro de Bunhiça, Q.20, Casa nº 7, Matola</span>
+        </div>
+
+        <!-- Perfil -->
+        <h2><i class="fas fa-user-edit"></i> Perfil</h2>
+        <p>
+            Profissional com experiência consolidada nas áreas de contabilidade, facturação, gestão administrativa e financeira. 
+            Destaco‑me pela facilidade de aprendizagem, elevado senso de responsabilidade, resiliência em contextos de pressão 
+            e comunicação clara, competências que me permitem contribuir de forma prática e eficiente para os objectivos da equipa.
+        </p>
+
+        <!-- Duas colunas com alinhamento de títulos -->
+        <div class="two-col-grid">
+            <!-- Coluna esquerda -->
+            <div class="col-left">
+                <div class="title-group">
+                    <h2><i class="fas fa-language"></i> Línguas</h2>
+                </div>
+                <ul class="custom-bullet">
+                    <li>Português – Fluente</li>
+                    <li>Inglês – Intermédio</li>
+                    <li>Xangana – Intermédio</li>
+                </ul>
+
+                <div class="title-group" style="padding-top: 55px;">
+                    <h2><i class="fas fa-graduation-cap"></i> Formação académica</h2>
+                </div>
+                <div class="education-section">
+                    <div class="education-item">
+                        <div class="education-title">Licenciatura em Contabilidade e Auditoria</div>
+                        <div class="education-detail">
+                            Instituto Superior de Contabilidade e Auditoria de Moçambique (ISCAM) – 2019
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-title">12.ª Classe</div>
+                        <div class="education-detail">
+                            Escola Secundária da Machava-Sede – 2013
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-title">Inglês (IV níveis)</div>
+                        <div class="education-detail">
+                            School Solution – 2015
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna direita -->
+            <div class="col-right">
+                <div class="title-group">
+                    <h2><i class="fas fa-chart-line"></i> Áreas de interesse</h2>
+                </div>
+                <ul class="custom-bullet">
+                    <li>Contabilidade geral e fiscal</li>
+                    <li>Análise de crédito e cobranças</li>
+                    <li>Gestão de contratos e fornecedores</li>
+                    <li>Reporting financeiro e fecho de contas</li>
+                </ul>
+
+                <div class="title-group">
+                    <h2><i class="fas fa-laptop-code"></i> Competências técnicas</h2>
+                </div>
+                <div class="skills-grid">
+                    <span class="skill-item">MS Excel Avançado</span>
+                    <span class="skill-item">MS Outlook / E-mail</span>
+                    <span class="skill-item">MS Word / PowerPoint</span>
+                    <span class="skill-item">Controlo de tesouraria / caixa</span>
+                    <span class="skill-item">Facturação e documentos comerciais</span>
+                    <span class="skill-item">Gestão de Stocks (LIFO, FIFO, CMP)</span>
+                    <span class="skill-item">PRIMAVERA (Vendas, Contas Correntes, Relatórios)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PÁGINA 2 – EXPERIÊNCIA PROFISSIONAL + REFERÊNCIAS -->
+    <div class="page">
+        <h2><i class="fas fa-briefcase"></i> Experiência profissional</h2>
+
+        <div class="job">
+            <div class="job-title">Assistente de Contabilidade e Qualidade</div>
+            <div class="company">Soda Serviços, Lda</div>
+            <span class="period">2022 – 2026</span>
+            <ul class="desc-list">
+                <li>Gestão de documentos de qualidade, registo de não conformidades e suporte ao controlo interno;</li>
+                <li>Processamento de facturação e monitorização de prazos de pagamento a fornecedores.</li>
+                <li>Apoio na elaboração de relatórios contabilísticos e reconciliações bancárias;</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-title">Técnica de Facturação</div>
+            <div class="company">Clean Africa, Lda</div>
+            <span class="period">2020 – 2022</span>
+            <ul class="desc-list">
+                <li>Gestão de contratos comerciais, processamento de documentos e coordenação de cobranças;</li>
+                <li>Utilização do software Primavera para controlo de facturação e contas correntes.</li>
+                <li>Auxílio no fecho mensal de contas e reconciliação de extratos de clientes;</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-title">Chefe do Departamento de Administração e Finanças</div>
+            <div class="company">Observatório da Pessoa Idosa</div>
+            <span class="period">2018 – 2019</span>
+            <ul class="desc-list">
+                <li>Gestão de caixa e bancos, alocação de fundos para despesas fixas e variáveis;</li>
+                <li>Emissão de cheques, captação de investidores e supervisão financeira;</li>
+                <li>Elaboração de relatórios de tesouraria e suporte à direcção.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-title">Estagiária – Contabilidade</div>
+            <div class="company">TITIO Consultoria, Marketing & Serviços, Lda</div>
+            <span class="period">2018 – 2019</span>
+            <ul class="desc-list">
+                <li>Coordenação de pagamentos e recebimentos (levantamento e depósito de cheques);</li>
+                <li>Apoio na preparação de documentos fiscais e lançamentos contabilísticos.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-title">Professora de Lar (Explicadora)</div>
+            <div class="company">Ensino Básico, Geral e Médio – Machava KM/15</div>
+            <span class="period">2014 – 2017</span>
+            <ul class="desc-list">
+                <li>Planeamento de aulas e reforço de conteúdos para alunos do ensino básico e secundário.</li>
+                <li>Acompanhamento pedagógico nas disciplinas de matemática, português e ciências;</li>
+            </ul>
+        </div>
+
+        <h2><i class="fas fa-address-card"></i> Referências profissionais</h2>
+        <div class="ref-item">
+            <i class="fas fa-user-tie"></i> <strong>Dina Chicane</strong> – Directora Geral, Soda Serviços, Lda<br>
+            <i class="fas fa-phone-alt"></i> +258 84 144 4256 / +258 87 538 1803
+        </div>
+        <div class="ref-item">
+            <i class="fas fa-user-tie"></i> <strong>Idelson Cumbane</strong> – Chefe de Recursos Humanos, Clean África, Lda<br>
+            <i class="fas fa-phone-alt"></i> +258 84 673 5364
+        </div>
+    </div>
+</body>
+</html>
